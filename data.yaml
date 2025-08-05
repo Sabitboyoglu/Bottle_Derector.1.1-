@@ -1,0 +1,6 @@
+train: splits/images
+val: splits/images  # ayrı bir validation setin yoksa aynı klasörü kullanabilirsin
+
+nc: 5  # sınıf sayısı
+
+names: ["sise", "ters_sise", "kapakli_sise", "yatay_sise", "bos"]
